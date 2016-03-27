@@ -11,13 +11,12 @@ Folha de Estilo é o termo atribuído a um conjunto de regras de padronização 
 
 _Camel Case_ é a denominação em inglês para a técnica de escrever palavras ou frases, onde a primeira palavra é iniciada com letra minúscula e as demais iniciadas com letra maiúscula e unidas sem espaços. É o padrão adotado no código-fonte deste projeto para a declaração de variáveis e métodos. 
 
-Exempo de declaração de variável:  ** private int idUser;**
+Exempo de declaração de variável:  private int idUser;**
 
 Exemplo de método:
-public int **getIdUser**(){
 
+public int getIdUser(){
         return idUser;
-
 }
 
 ##### Pascal Case
