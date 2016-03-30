@@ -37,22 +37,24 @@ Class example:
         public EventException(String message) {super(message);}
     }
 
-**1.5** Utilizar nomes significativos para nomear variáveis e não utilizar abreviações.
+**1.5** Use meaningful names to naming variables.
 
-Exempla:
+não utilizar abreviações.
+
+Example:
 
     private boolean isUsernameValid;
     private String birthDate;
 
 **1.6**  Não use nome de variáveis com um único caractere como _i_, exceto em laços de repetição.
 
-#### 2. Indentação e Espaçamento
+#### 2. Formatting
 
-**2.1** Usar TAB para indentação, com tamanho 4.
+**2.1** Use TAB para indentação, com tamanho 4.
 
-**2.2** Usar uma linha em branco para separar grupos lógicos de código.
+**2.2** Use a blank line to separate logic groups.
 
-Exemplo:
+Example:
 
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
                              Bundle savedInstanceState) {
