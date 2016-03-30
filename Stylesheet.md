@@ -136,19 +136,19 @@ Exemplo:
 
     switch (position) {
         case Position.Museu:
-            aux = "Museu";
+            category = "Museu";
             break;
         case Position.Parque:
-            aux = "Parque";
+            category = "Parque";
             break;
         case Position.Teatro:
-            aux = "Teatro";
+            category = "Teatro";
             break;
         case Position.Shop:
-            aux = "shop";
+            category = "shop";
             break;
         case Position.Unidade:
-            aux = Unidade;
+            category = Unidade;
             break;
     }
  
