@@ -1,35 +1,37 @@
 ### Stylesheet
 
-Folha de Estilo é o termo atribuído a um conjunto de regras de padronização de código pré determinadas que serão utilizadas por um determinada empresa ou em um projeto. As regras contidas no documento a seguir apresentam normas que serão aplicadas no projeto EuVou.
-
+This stylesheet is a set of code standards predetermined to be used in EuVou project. 
 ***
 
+#### 1. Naming
 
-#### 1. Convenções de Nomeclatura
+**1.1** Use Camel Case to name variables;
 
-**1.1** Usar Camel Case para nomes de variáveis;
+**1.2** Use Camel Case to name methods and parameters;
 
-**1.2** Usar Camel Case para nomes de métodos e seus parâmetros;
+_Camel Case_ is a english denomination to the write words and phrases technique, wich the first word is inicialized by lower case, and the others words are inicialized by upper case, and united without whitespaces.
 
-_Camel Case_ é a denominação em inglês para a técnica de escrever palavras ou frases, onde a primeira palavra é iniciada com letra minúscula e as demais iniciadas com letra maiúscula e unidas sem espaços. É o padrão adotado no código-fonte deste projeto para a nomes de variáveis, métodos e seus parâmetros. 
+Onde a primeira palavra é iniciada com letra minúscula e as demais iniciadas com letra maiúscula e unidas sem espaços. É o padrão adotado no código-fonte deste projeto para a nomes de variáveis, métodos e seus parâmetros. 
 
-Exempo de declaração de variável:
+Variable declaration example:
 
     private int idUser;
 
-**1.3** O nome do método deve dizer o que ele faz. Não há necessidade de comentar o que o método faz, se seu nome é evidente.
+**1.3** The method's name should say what it do.
 
-Exemplo de método:
+Method naming example:
 
     public String searchUserById(int idUser){
         return this.executeConsult("SELECT * from vw_user WHERE idUser="+idUser+"").toString();
     }
 
-**1.4** Usar Pascal Case para nomes de classes
+**1.4** Use Pascal Case to name classes.
 
-_Pascal Case_ é uma técnica semelhante ao Camel Case, porém escrevem-se as palavras iniciando com a letra maiúscula. No projeto será utilizada para a nomeação de classes.
+_Pascal Case_ is a technique like Camel Case, but the words are write with the first letter in upper case. This standard will be used for naming classes in the project.
 
-Exemplo de classe: 
+é uma técnica semelhante ao Camel Case, porém escrevem-se as palavras iniciando com a letra maiúscula. No projeto será utilizada para a nomeação de classes.
+
+Class example: 
 
     public class EventException extends Exception{
         public EventException(String message) {super(message);}
@@ -37,7 +39,7 @@ Exemplo de classe:
 
 **1.5** Utilizar nomes significativos para nomear variáveis e não utilizar abreviações.
 
-Exemplo:
+Exempla:
 
     private boolean isUsernameValid;
     private String birthDate;
@@ -118,7 +120,7 @@ Exemplos:
         setContentView(R.layout.activity_search_user); 
     }
 
-#### 4. Boas práticas
+#### 4. Good Practices
 
 **4.1** Não usar números ou strings para indicar valores discretos.
 
@@ -154,13 +156,7 @@ Exemplo:
 
 Exemplo:
 
-    class DatabaseConfig{
-
-        const HOST = "mysql.hostinger.com.br";
-        const USERNAME = "u956965464_euvou";
-        const PASSWORD = "loveteam";
-        const DATABASE_NAME = "u956965464_euvou";
-    }
+    private final int LOGGED_OUT = -1;
 
 **4.3** Um método deve fazer apenas uma tarefa.
 
