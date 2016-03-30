@@ -9,7 +9,7 @@ This stylesheet is a set of code standards predetermined to be used in EuVou pro
 
 **1.2** Use Camel Case to name methods and parameters;
 
-_Camel Case_ is a english denomination to the write words and phrases technique, wich the first word is inicialized by lower case, and the others words are inicialized by upper case, and united without whitespaces.
+_Camel Case_ is the name for the technique of writing words and phrases, in which the first word is initialized by lower case letter, and the others words are initialized by upper case, and united without whitespaces.
 
 Onde a primeira palavra é iniciada com letra minúscula e as demais iniciadas com letra maiúscula e unidas sem espaços. É o padrão adotado no código-fonte deste projeto para a nomes de variáveis, métodos e seus parâmetros. 
 
