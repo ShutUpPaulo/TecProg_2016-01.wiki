@@ -6,4 +6,4 @@ Este repositório contém o projeto desenvolvido durante a disciplina de Método
 
 ##### Os documentos relacionados à melhoria de código são:
 
-* [Folha de Estilo] (https://github.com/ShutUpPaulo/TecProg_2016-01/wiki/Folha-de-Estilo);
+* [Stylesheet] (https://github.com/ShutUpPaulo/TecProg_2016-01/wiki/Stylesheet);
