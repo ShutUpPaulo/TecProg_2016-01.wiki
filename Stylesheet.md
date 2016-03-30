@@ -1,4 +1,4 @@
-### Folha de Estilo
+### Stylesheet
 
 Folha de Estilo é o termo atribuído a um conjunto de regras de padronização de código pré determinadas que serão utilizadas por um determinada empresa ou em um projeto. As regras contidas no documento a seguir apresentam normas que serão aplicadas no projeto EuVou.
 
