@@ -9,7 +9,7 @@ This document is a set of code conventions to be used at EuVou project.
 
 **1.2** Use Camel Case to name methods and parameters;
 
-_Camel Case_ is a naming convention to write words and phrases, in which the first word is initialized by lower case letter, and the others words beggins with a capital letter, and united without whitespaces.
+_Camel Case_ is a naming convention to write words and phrases, in which the first word is initialized by lower case letter, and the others words beggins with a capital letter, and are united without whitespaces.
 
 Variable declaration example:
 
@@ -25,7 +25,7 @@ Method naming example:
 
 **1.4** Use Pascal Case to name classes.
 
-_Pascal Case_ is a naming convention like Camel Case, but the first word beggins with a capital letter. This convention will be used for naming classes in the project.
+_Pascal Case_ is a naming convention like Camel Case, but the first word beggins with a capital letter. This convention will be used for naming classes in this project.
 
 Class example: 
 
@@ -67,11 +67,11 @@ Example:
         return view;
     }
 
-**2.3** A chave de abertura deve ser colocada na mesma linha da função, estrutura de repetição ou condicional, e a chave de fechamento deve estar um nível atrás do código dentro das chaves.
+**2.3** The brace should be placed in the same line of the function, repeating structure or conditional, and the lock key must be a level behind the code within the braces.
 
-**2.4** Deve ser colocado um espaço depois de cada operador, método e atributo.
+**2.4** One blank space must exist after each operator, method and attribute.
 
-Exemplo:
+Example:
 
             for(int i = 1; i < eventCategories.length; ++i){
                 text += (", " + eventCategories[i]);
@@ -79,17 +79,17 @@ Exemplo:
 
 #### 3. Comments
 
-**3.1** Os comentários devem ter a mesma indentação do código.
+**3.1** The comments should have the same indentation as the code.
 
-**3.2** Os comentários devem iniciar-se com letra maiúscula e finalizados com ponto final.
+**3.2** The comments should start with uppercase and be ended by a end point.
 
-**3.3** Deve-se comentar inicialização de variáveis justificando o motivo do valor inicial.
+**3.3** It's necessary to explain (in a comment) the reason of initial value of declared variables.
 
-**3.4** Os comentários devem ser escritos no idioma da linguagem de programação.
+**3.4** The comments should be written in the language used in the code.
 
-**3.5** Deve-se usar // para comentários de apenas uma linha, e /* */ para comentários de mais de uma linha.
+**3.5** It has to use // to comments with just one line and /* */ to comments with more than one line.
 
-**3.6** Deve-se usar um espaço depois da abertura do comentário, e antes do fechamento do comentário para os casos de comentários de mais de uma linha.
+**3.6** It's necessary to put one blank space after the opening of a comment anda after the ending of the comment in case of comment with more than one line.
 
 Exemplo de comentário de uma linha:
 
@@ -108,9 +108,9 @@ Exemplo de comentário de mais de uma linha:
         return Integer.parseInt(jsonObject.getJSONObject("0").getString(COLUMN_USER_ID));
     }
 
-**3.7** Deve-se colocar @Override antes de todos os métodos sobrescritos.
+**3.7** Must be placed @Override before all the methods overriden.
 
-Exemplos:
+Example:
 
     @Override 
     protected void onCreate (Bundle savedInstanceState) { 
@@ -120,9 +120,9 @@ Exemplos:
 
 #### 4. Good Practices
 
-**4.1** Não usar números ou strings para indicar valores discretos.
+**4.1** Numbers or strings can't be used to indicate discret values.
 
-Exemplo:
+Example:
 
     enum Position{
        Museu, 
@@ -150,15 +150,15 @@ Exemplo:
             break;
     }
  
-**4.2** Use constantes no lugar de números fixos no código.
+**4.2** Use constants instead of fixed numbers in the code.
 
-Exemplo:
+Example:
 
     private final int LOGGED_OUT = -1;
 
-**4.3** Um método deve fazer apenas uma tarefa.
+**4.3** A method must do only one task.
 
-Exemplo:
+Example:
 
     public String deleteEvent(Event event) { 
         return this.executeQuery("DELETE FROM tb_event WHERE idEvent ="+event.getIdEvent()); 
