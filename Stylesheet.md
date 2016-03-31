@@ -30,7 +30,7 @@ _Pascal Case_ is a naming convention like Camel Case, but the first word beggins
 Class example: 
 
     public class EventException extends Exception{
-        public EventException(String message) {
+        public EventException(String message){
             super(message);
         }
     }
@@ -50,10 +50,14 @@ Example:
 
 **2.2.** Use a blank line to separate logic groups.
 
+**2.3.** Lines should have less than 80 characters.
+
+**2.4.** If the limit is reached, the line must be broken after a `,` or operator.
+
 Example:
 
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
+                             Bundle savedInstanceState){
 
         View view = inflater.inflate(R.layout.fragment_disable_account, container, false);
 
@@ -66,13 +70,15 @@ Example:
         return view;
     }
 
-**2.3.** The brace should be placed in the same line of the function, loops or conditional structure, and the lock key must be a level behind the code within the braces.
+**2.5.** The brace should be placed in the same line of the function, loops or conditional structure, and the lock key must be a level behind the code within the braces.
 
-**2.4.** There should be spaces around operators, comparators, `=`, `:` and `?`.
+**2.6.** There should be spaces around operators, comparators, `=`, `:` and `?`.
 
-**2.5.** There should be no spaces after `(`, `[` and before `)`, `]`. 
+**2.7.** There should be no spaces after `(`, `[` and before `)`, `]`. 
 
-**2.6.** In loops, there should be one space after semicolons.
+**2.8.** In loops, there should be one space after semicolons.
+
+**2.9.** There should be no spaces after the method name and after `for`, `if`, `else if` and `switch`.
 
 Example:
 
@@ -97,7 +103,7 @@ Example:
 Example of comment with just one line:
 
     // Inflating menu for logged users.
-    if(USER_STATUS != LOGGED_OUT) {
+    if(USER_STATUS != LOGGED_OUT){
       inflater.inflate(R.menu.home_page_logged_in, menu);
     }
 
@@ -116,7 +122,7 @@ Example of comment with more than one line:
 Example:
 
     @Override 
-    protected void onCreate (Bundle savedInstanceState) { 
+    protected void onCreate(Bundle savedInstanceState){ 
         super.onCreate(savedInstanceState); 
         setContentView(R.layout.activity_search_user); 
     }
@@ -135,7 +141,7 @@ Example:
        Unidade
     }
 
-    switch (position) {
+    switch(position){
         case Position.Museu:
             category = "Museu";
             break;
@@ -167,6 +173,6 @@ Example:
 
 Example:
 
-    public String deleteEvent(Event event) { 
+    public String deleteEvent(Event event){ 
         return this.executeQuery("DELETE FROM tb_event WHERE idEvent ="+event.getIdEvent()); 
     }
