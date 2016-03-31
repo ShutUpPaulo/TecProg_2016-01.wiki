@@ -50,7 +50,7 @@ _Screaming Snake Case_ is a naming convention to write words and phrases, in whi
 
 Example:
 
-    private static final String SUCCESSFULL_CADASTRATION_MESSAGE = "Evento cadastrado com sucesso :)";
+    private int USER_STATUS;
 
 #### 2. Formatting
 
