@@ -1,6 +1,6 @@
 ### Stylesheet
 
-This stylesheet is a set of code standards predetermined to be used in EuVou project. 
+This document is a set of code conventions to be used at EuVou project. 
 ***
 
 #### 1. Naming
@@ -9,15 +9,13 @@ This stylesheet is a set of code standards predetermined to be used in EuVou pro
 
 **1.2** Use Camel Case to name methods and parameters;
 
-_Camel Case_ is the name for the technique of writing words and phrases, in which the first word is initialized by lower case letter, and the others words are initialized by upper case, and united without whitespaces.
-
-Onde a primeira palavra é iniciada com letra minúscula e as demais iniciadas com letra maiúscula e unidas sem espaços. É o padrão adotado no código-fonte deste projeto para a nomes de variáveis, métodos e seus parâmetros. 
+_Camel Case_ is a naming convention to write words and phrases, in which the first word is initialized by lower case letter, and the others words beggins with a capital letter, and united without whitespaces.
 
 Variable declaration example:
 
     private int idUser;
 
-**1.3** The method's name should say what it do.
+**1.3** The method name should represent what it does.
 
 Method naming example:
 
@@ -27,30 +25,28 @@ Method naming example:
 
 **1.4** Use Pascal Case to name classes.
 
-_Pascal Case_ is a technique like Camel Case, but the words are write with the first letter in upper case. This standard will be used for naming classes in the project.
-
-é uma técnica semelhante ao Camel Case, porém escrevem-se as palavras iniciando com a letra maiúscula. No projeto será utilizada para a nomeação de classes.
+_Pascal Case_ is a naming convention like Camel Case, but the first word beggins with a capital letter. This convention will be used for naming classes in the project.
 
 Class example: 
 
     public class EventException extends Exception{
-        public EventException(String message) {super(message);}
+        public EventException(String message) {
+            super(message);
+        }
     }
 
-**1.5** Use meaningful names to naming variables.
-
-não utilizar abreviações.
+**1.5** Use meaningful names to naming variables. Abreviattions should not be used.
 
 Example:
 
     private boolean isUsernameValid;
     private String birthDate;
 
-**1.6**  Não use nome de variáveis com um único caractere como _i_, exceto em laços de repetição.
+**1.6**  There should be no variable names with just one character, like `a`, `b`, `c`. Except the character `i` in loopings. 
 
 #### 2. Formatting
 
-**2.1** Use TAB para indentação, com tamanho 4.
+**2.1** Use TAB to indent, with size 4.
 
 **2.2** Use a blank line to separate logic groups.
 
@@ -81,7 +77,7 @@ Exemplo:
                 text += (", " + eventCategories[i]);
             }
 
-#### 3. Comentários
+#### 3. Comments
 
 **3.1** Os comentários devem ter a mesma indentação do código.
 
