@@ -44,6 +44,14 @@ Example:
 
 **1.6.**  There should be no variable names with just one character, like `a`, `b`, `c`. Except the character `i` in loopings. 
 
+**1.7.** Constants should be written in Screaming Snake Case.
+
+_Screaming Snake Case_ is a naming convention to write words and phrases, in which the words are separated with one underscore character, no spaces, and all letters are in uppercase.
+
+Example:
+
+    private static final String SUCCESSFULL_CADASTRATION_MESSAGE = "Evento cadastrado com sucesso :)";
+
 #### 2. Formatting
 
 **2.1.** Use TAB to indent, with size 4.
@@ -161,15 +169,11 @@ Example:
  
 **4.2.** Use constants instead of fixed numbers in the code.
 
-**4.3.** Constants should be written in Screaming Snake Case.
-
-_Screaming Snake Case_ is a naming convention to write words and phrases, in which the words are separated with one underscore character, no spaces, and all letters are in uppercase.
-
 Example:
     
     private final int LOGGED_OUT = -1;
 
-**4.4.** A method must do only one task.
+**4.3.** A method must do only one task.
 
 Example:
 
