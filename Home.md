@@ -7,4 +7,4 @@ This repository contains the project developed in the college about the Software
 
 ##### The documents related to the code's improvement are: 
 * [Stylesheet] (https://github.com/ShutUpPaulo/TecProg_2016-01/wiki/Stylesheet);
-* [List of variables and methods] (https://github.com/ShutUpPaulo/TecProg_2016-01/wiki/List_of_variable_methods);
+* [List of variables and methods] (https://github.com/ShutUpPaulo/TecProg_2016-01/wiki/List-of-variable-and-methods);
