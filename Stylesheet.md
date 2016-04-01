@@ -179,7 +179,7 @@ Example:
         return this.executeQuery("DELETE FROM tb_event WHERE idEvent ="+event.getIdEvent()); 
     }
 
-**4.4.** Every if must have a corresponding else.
+**4.4.** Every `if` must have a corresponding `else`.
 
 Example:
 
