@@ -34,6 +34,22 @@
 | latitude | String       | Stores the latitude of the event to be updated                                         |               
 | longitude | String       | Stores the longitude of the event to be updated  |               
 | categories | Vector<String>       | Stores the categories of the event to be updated                                |  
+| showCheckBox     | CheckBox      | CheckBox that represent the show event category         |
+| expositionCheckBox  | CheckBox             |  CheckBox that represent the exposition event category |
+| cinemaCheckBox  | CheckBox       |  CheckBox that represents the cinema event category   |
+| museumCheckBox  | CheckBox       |  CheckBox that represents the museum event category    |
+| theaterCheckBox | CheckBox       |  CheckBox that represents the theater event category    |
+| educationCheckBox  | CheckBox             |  CheckBox that represents the education event category |
+| othersCheckBox  | CheckBox       |  CheckBox that represents the "others" event category   |
+| sportsCheckBox  | CheckBox       |  CheckBox that represents the sports event category    |
+| partyCheckBox | CheckBox       |  CheckBox that represents the party event category    |
+| nameField  | EditText       |  EditText that represents the event name field   |
+| dateField  | EditText       |  EditText that represents the event date field    |
+| hourField | EditText       |  EditText that represents the event hour field    |
+| descriptionField  | EditText             |  EditText that represents the event description field |
+| addressField  | EditText       |  EditText that represents the event address field   |
+|priceDecimalField  | EditText       |  EditText that represents the decimal part of the event price field    |
+| priceRealField | EditText       |  EditText that represents real part of the event price field    |
 
 * EditOrRemoveFragment
 
@@ -85,6 +101,7 @@
 | onClick  | void       | View view    |
 | addCheckBoxListeners  | void       | View view    |
 | onActivityResult  | void       | int requestCode, int resultCode, Intent data    |
+
 
 * EditOrRemoveFragment
 
