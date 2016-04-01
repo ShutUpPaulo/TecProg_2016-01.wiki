@@ -5,7 +5,7 @@ This document is a set of code conventions to be used at EuVou project.
 * 1. [[Naming|Stylesheet#1-naming]]
 * 2. [[Formatting|Stylesheet#2-formatting]]
 * 3. [[Comments|Stylesheet#3-comments]]
-* 4. [Good Practices|Stylesheet#4-good-practices]]
+* 4. [[Good Practices|Stylesheet#4-good-practices]]
 
 ***
 
@@ -58,6 +58,9 @@ Example:
 
     private int USER_STATUS;
 
+
+**[[Back to top|Stylesheet#stylesheet]]**
+
 #### 2. Formatting
 
 **2.1.** Use TAB to indent, with size 4.
@@ -97,6 +100,9 @@ Example:
             for(int i = 1; i < eventCategories.length; ++i){
                 text += (", " + eventCategories[i]);
             }
+
+
+**[[Back to top|Stylesheet#stylesheet]]**
 
 #### 3. Comments
 
@@ -138,6 +144,10 @@ Example:
         super.onCreate(savedInstanceState); 
         setContentView(R.layout.activity_search_user); 
     }
+
+
+**[[Back to top|Stylesheet#stylesheet]]**
+
 
 #### 4. Good Practices
 
@@ -194,3 +204,7 @@ Example:
     }else{
         fillList();
     }
+
+
+**[[Back to top|Stylesheet#stylesheet]]**
+
