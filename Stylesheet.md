@@ -149,7 +149,7 @@ Example:
 **[[Back to top|Stylesheet#stylesheet]]**
 
 
-#### 4. Good Practices
+#### 4. Good Practices  **[[Back to top|Stylesheet#stylesheet]]**
 
 **4.1.** Numbers or strings can not be used to indicate discret values.
 
@@ -206,5 +206,5 @@ Example:
     }
 
 
-**[[Back to top|Stylesheet#stylesheet]]**
+
 
