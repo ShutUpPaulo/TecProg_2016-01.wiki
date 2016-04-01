@@ -85,7 +85,7 @@ Example:
         return view;
     }
 
-**2.4.** The brace should be placed in the same line of the function, loops or conditional structure, and the lock key must be a level behind the code within the braces.
+**2.4.** The opening brace must be in the same line of the function, loops or conditional structure, and the closing brace must be in a level behind the code.
 
 **2.5.** There should be spaces around operators, comparators, `=`, `:` and `?`.
 
