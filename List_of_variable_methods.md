@@ -1,4 +1,4 @@
-## Variáveis por classe
+## Attributes by class
 
 * RecommendEvent
 
@@ -26,7 +26,7 @@
 | findEvaluation | JSONObject       | Stores the event evaluations                                         |               |
 
 
-## Métodos por classe
+## Methods by class
 
 * RecommendEvent
 
@@ -44,3 +44,13 @@
 | ---------------------- | ---------------- | ----------------- |
 | EventRecommendationDAO | Constructor      | Activity activity |
 | recommendEvents        | JSONObject       | int idUser        |
+
+
+* EventEvaluationDAO
+
+| Name                   | Return type      | Arguments                  |
+| ---------------------- | ---------------- | -------------------------- |
+| EventEvaluationDAO     | Constructor      |                            |
+| EventEvaluationDAO     | Constructor      | Activity activity          |
+| evaluateEvent          | void             | EventEvaluation evaluation |
+| searchEventEvaluation  | JSONObject       | int eventId, int userId    |
