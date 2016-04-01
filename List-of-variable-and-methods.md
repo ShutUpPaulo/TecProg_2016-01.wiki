@@ -25,6 +25,15 @@
 | QUERY          | String           | Stores the query of search event by id on the table evaluate_event   |               |
 | findEvaluation | JSONObject       | Stores the event evaluations                                         |               |
 
+* EditEventFragment
+
+| Name           | Type             | Description                                                          | Default Value |
+| -------------- | ---------------- | -------------------------------------------------------------------- | ------------- |
+| idEvent          | int           | Stores the event id |               |
+| SUCCESFULL_UPDATE_MESSAGE          | String           | Stores the sucessfull message for event update    |               |
+| latitude | String       | Stores the event latitude                                         |               
+| longitude | String       | Stores the event longitude                                        |               
+| 
 
 ## Methods by class
 
