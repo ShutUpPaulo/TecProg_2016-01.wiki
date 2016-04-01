@@ -63,3 +63,15 @@
 | EventEvaluationDAO     | Constructor      | Activity activity          |
 | evaluateEvent          | void             | EventEvaluation evaluation |
 | searchEventEvaluation  | JSONObject       | int eventId, int userId    |
+
+* EditEventFragment
+
+| Name                   | Return type      | Arguments                  |
+| ---------------------- | ---------------- | -------------------------- |
+| onCreateView           | View         |LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState                            |
+| updateEventOnDataBase     | void      | Event event          |
+| updateEvent          | void             |  |
+| addEventCategories  | void       | View view    |
+| onClick  | void       | View view    |
+| addCheckBoxListeners  | void       | View view    |
+| onActivityResult  | void       | int requestCode, int resultCode, Intent data    |
