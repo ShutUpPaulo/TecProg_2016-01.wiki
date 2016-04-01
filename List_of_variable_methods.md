@@ -1,0 +1,46 @@
+## Variáveis por classe
+
+* RecommendEvent
+
+| Name      | Type             | Description                                             | Default Value |
+| --------  | ---------------- | ------------------------------------------------------- | ------------- |
+| listView  | ListView         | Stores the listview of List Recommendations             |               |
+| events    | ArrayList<Event> | Stores the events that have to be shown on the ListView |               |
+| eventData | JSONObject       | Stores the events that have to be shown on the ListView |               |
+| idUser    | int              | Stores the id of the user who is logged in              |               |
+
+
+* EventRecommendationDAO
+
+| Name      | Type             | Description                                                | Default Value |
+| --------  | ---------------- | ---------------------------------------------------------- | ------------- |
+| QUERY     | String           | Stores the query which decides what events will be listed  |               |
+
+
+* EventEvaluationDAO
+
+| Name           | Type             | Description                                                          | Default Value |
+| -------------- | ---------------- | -------------------------------------------------------------------- | ------------- |
+| QUERY          | String           | Stores the query of insertion and update on the table evaluate_event |               |
+| QUERY          | String           | Stores the query of search event by id on the table evaluate_event   |               |
+| findEvaluation | JSONObject       | Stores the event evaluations                                         |               |
+
+
+## Métodos por classe
+
+* RecommendEvent
+
+| Name           | Return type      | Arguments |
+| -------------- | ---------------- | --------- |
+| RecommendEvent | Constructor      |           |
+| onCreateView   | View             |LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState|
+| fillList       | void             |           |
+| onItemClick    | void             |AdapterView<?> parent, View view, int position, long id|
+
+
+* EventRecommendationDAO
+
+| Name                   | Return type      | Arguments         |
+| ---------------------- | ---------------- | ----------------- |
+| EventRecommendationDAO | Constructor      | Activity activity |
+| recommendEvents        | JSONObject       | int idUser        |
