@@ -5,9 +5,9 @@ This document is a set of code conventions to be used at EuVou project.
 
 #### 1. Naming
 
-**1.1.** Use Camel Case to name variables;
+**1.1.** Use Camel Case to name variables.
 
-**1.2.** Use Camel Case to name methods and parameters;
+**1.2.** Use Camel Case to name methods and parameters.
 
 _Camel Case_ is a naming convention to write words and phrases, in which the first word is initialized by lower case letter, and the others words beggins with a capital letter, and are united without whitespaces.
 
@@ -181,7 +181,7 @@ Example:
         return this.executeQuery("DELETE FROM tb_event WHERE idEvent ="+event.getIdEvent()); 
     }
 
-**4.4.** Every if must have a corresponding else
+**4.4.** Every if must have a corresponding else.
 
 Example:
 
