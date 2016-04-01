@@ -5,13 +5,13 @@ This document is a set of code conventions to be used at EuVou project.
 
 #### 1. Naming
 
-**1.1.** Use Camel Case to name variables.
+**1.1.** Use Camel Case to name attributes.
 
 **1.2.** Use Camel Case to name methods and parameters.
 
 _Camel Case_ is a naming convention to write words and phrases, in which the first word is initialized by lower case letter, and the others words beggins with a capital letter, and are united without whitespaces.
 
-Variable declaration example:
+Attribute declaration example:
 
     private int idUser;
 
@@ -35,14 +35,14 @@ Class example:
         }
     }
 
-**1.5.** Use meaningful names to naming variables. Abreviattions should not be used.
+**1.5.** Use meaningful names to naming attributes. Abreviattions should not be used.
 
 Example:
 
     private boolean isUsernameValid;
     private String birthDate;
 
-**1.6.**  There should be no variable names with just one character, like `a`, `b`, `c`. Except the character `i` in loopings. 
+**1.6.**  There should be no attributes names with just one character, like `a`, `b`, `c`. Except the character `i` in loopings. 
 
 **1.7.** Constants should be written in Screaming Snake Case.
 
@@ -98,7 +98,7 @@ Example:
 
 **3.2.** The comments should start with uppercase and be ended by a end point.
 
-**3.3.** It is necessary to explain (in a comment) the reason of initial value of declared variables.
+**3.3.** It is necessary to explain (in a comment) the reason of initial value of declared attributes.
 
 **3.4.** The comments should be written in the language used in the code.
 
