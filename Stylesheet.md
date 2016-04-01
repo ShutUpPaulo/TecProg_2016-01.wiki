@@ -104,9 +104,9 @@ Example:
 
 **3.4.** The comments should be written in the language used in the code.
 
-**3.5.** It has to use `//` to comments with just one line and `/*` ... `*/` to comments with more than one line.
+**3.5.** It has to be used `//` to comments with just one line and `/*` ... `*/` to comments with more than one line.
 
-**3.6.** It is necessary to put one blank space after the opening of a comment anda after the ending of the comment in case of comment with more than one line.
+**3.6.** It is necessary to put one blank space after the opening of a comment and after the ending of the comment in case of comments with more than one line.
 
 Example of comment with just one line:
 
