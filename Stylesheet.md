@@ -67,7 +67,7 @@ Example:
 
 **2.2.** Use a blank line to separate logic groups.
 
-**2.3.** Lines should have less than 80 characters.
+**2.3.** Lines should have less than 90 characters.
 
 Example:
 
