@@ -40,7 +40,7 @@
 | Name      | Type             | Description                                             | Default Value |
 | --------  | ---------------- | ------------------------------------------------------- | ------------- |
 | event  | Event         | Object of Event class           |               |
-|eventCategoriesText| TextView |  | TextView that shows the event categories           ||
+|eventCategoriesText| TextView   | TextView that shows the event categories           ||
 | eventPriceText | TextView       | TextView that shows the event price |               |
 | showEvent    | ShowEvent              | Object of ShowEvent class              |               |             
 
