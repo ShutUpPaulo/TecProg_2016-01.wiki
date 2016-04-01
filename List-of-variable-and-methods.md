@@ -68,6 +68,7 @@
 
 | Name                   | Return type      | Arguments                  |
 | ---------------------- | ---------------- | -------------------------- |
+| EditEventFragment  | Constructor        |     |
 | onCreateView           | View         |LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState                            |
 | updateEventOnDataBase     | void      | Event event          |
 | updateEvent          | void             |  |
