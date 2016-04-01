@@ -33,7 +33,16 @@
 | SUCCESFULL_UPDATE_MESSAGE          | String           | Stores the successfull message for event update    | "Evento alterado com sucesso :)"              |
 | latitude | String       | Stores the latitude of the event to be updated                                         |               
 | longitude | String       | Stores the longitude of the event to be updated  |               
-| categories | Vector<String>       | Stores the categories of the event to be updated                                |               
+| categories | Vector<String>       | Stores the categories of the event to be updated                                |  
+
+* EditOrRemoveFragment
+
+| Name      | Type             | Description                                             | Default Value |
+| --------  | ---------------- | ------------------------------------------------------- | ------------- |
+| event  | Event         | Object of Event class           |               |
+|eventCategoriesText| TextView |  | TextView that shows the event categories           |
+| eventPriceText | TextView       | TextView that shows the event price |               |
+| showEvent    | ShowEvent              | Object of ShowEvent class              |               |             
 
 ## Methods by class
 
@@ -76,3 +85,11 @@
 | onClick  | void       | View view    |
 | addCheckBoxListeners  | void       | View view    |
 | onActivityResult  | void       | int requestCode, int resultCode, Intent data    |
+
+* EditOrRemoveFragment
+
+| Name                   | Return type      | Arguments                  |
+| ---------------------- | ---------------- | -------------------------- |
+| EditOrRemoveFragment     | Constructor      |                            |
+| onCreateView     | View      ||LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState                            |
+| onClick          | void             |  View view |
