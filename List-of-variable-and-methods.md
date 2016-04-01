@@ -122,3 +122,13 @@
 | EditOrRemoveFragment     | Constructor      |                            |
 | onCreateView     | View      ||LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState                            |
 | onClick          | void             |  View view |
+
+| Name                   | Return type      | Arguments                          |
+| ---------------------- | ---------------- | ---------------------------------- |
+| UserEvaluation         | Cosntructor      |                                    |
+| getRating              | Float            | rating, userId, userEvaluationId   |
+| setRating              | Float            |                                    |
+| getUserId              | Integer          |                                    |
+| setUserId              | Integer          | userId                             |
+| getUserEvaluatedId     | Integer          |                                    |
+
