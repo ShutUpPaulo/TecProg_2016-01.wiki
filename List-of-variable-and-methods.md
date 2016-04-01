@@ -1,5 +1,7 @@
 ## Attributes by class
 
+##DAO Classes
+
 * RecommendEvent
 
 | Name      | Type             | Description                                             | Default Value |
@@ -24,6 +26,8 @@
 | QUERY          | String           | Stores the query of insertion and update on the table evaluate_event |               |
 | QUERY          | String           | Stores the query of search event by id on the table evaluate_event   |               |
 | findEvaluation | JSONObject       | Stores the event evaluations                                         |               |
+
+##Controller Classes
 
 * EditEventFragment
 
@@ -60,6 +64,7 @@
 | eventPriceText | TextView       | TextView that shows the event price |               |
 | showEvent    | ShowEvent              | Object of ShowEvent class              |               |             
 
+## Model Classes
 
 * UserEvaluation
 
