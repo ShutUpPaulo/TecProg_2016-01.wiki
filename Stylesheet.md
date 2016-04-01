@@ -21,7 +21,7 @@ Attribute declaration example:
 
     private int idUser;
 
-**1.3.** The method name should represent what it does.
+**1.3.** The method name should represent what it does, using a verb.
 
 Method naming example:
 
@@ -197,13 +197,14 @@ Example:
 
 **4.4.** Every `if` must have a corresponding `else`.
 
+**4.5.** The main flow must be in the `if` and the alternative flow must be in the `else`
+
 Example:
 
-    if(idUser == -1){
-        Toast.makeText(getActivity().getBaseContext(), "Sem eventos recomendados!", Toast.LENGTH_LONG).show();
-    }else{
+    if(idUser != -1){
         fillList();
+    }else{
+        Toast.makeText(getActivity().getBaseContext(), "Sem eventos recomendados!", Toast.LENGTH_LONG).show();
     }
 
  **[[Back to top|Stylesheet#stylesheet]]**
-
