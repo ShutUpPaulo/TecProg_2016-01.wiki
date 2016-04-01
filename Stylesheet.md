@@ -207,4 +207,10 @@ Example:
         Toast.makeText(getActivity().getBaseContext(), "Sem eventos recomendados!", Toast.LENGTH_LONG).show();
     }
 
+#### 5. Exception
+
+**5.1.** In a `catch`, should be capted the specific exception, not the generic.
+
+
+
  **[[Back to top|Stylesheet#stylesheet]]**
