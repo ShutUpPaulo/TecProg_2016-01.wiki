@@ -1,6 +1,6 @@
 ## Attributes by class
 
-##DAO Classes
+### DAO Classes
 
 * RecommendEvent
 
@@ -27,7 +27,7 @@
 | QUERY          | String           | Stores the query of search event by id on the table evaluate_event   |               |
 | findEvaluation | JSONObject       | Stores the event evaluations                                         |               |
 
-##Controller Classes
+### Controller Classes
 
 * EditEventFragment
 
@@ -64,7 +64,7 @@
 | eventPriceText | TextView       | TextView that shows the event price |               |
 | showEvent    | ShowEvent              | Object of ShowEvent class              |               |             
 
-## Model Classes
+### Model Classes
 
 * UserEvaluation
 
@@ -77,7 +77,7 @@
 | USER_ID_IS_INVALID    | String           | Stores a message of invalid user's ID                   | "O identificador do usuário é inválido" |
 |USER_EVALUATED_ID_IS_INVALID | String     | Stores a message about invalid evaluation of user's ID  | "O identificador do usuário avaliado é inválido" |
 
-## Methods by class
+### Methods by class
 
 * RecommendEvent
 
