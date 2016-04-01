@@ -180,3 +180,13 @@ Example:
     public String deleteEvent(Event event){ 
         return this.executeQuery("DELETE FROM tb_event WHERE idEvent ="+event.getIdEvent()); 
     }
+
+**4.4.** Every if must have a corresponding else
+
+Example:
+
+    if(idUser == -1){
+        Toast.makeText(getActivity().getBaseContext(), "Sem eventos recomendados!", Toast.LENGTH_LONG).show();
+    }else{
+        fillList();
+    }
