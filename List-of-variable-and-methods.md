@@ -4,12 +4,12 @@
 
 * RecommendEvent
 
-| Name      | Type             | Description                                             | Default Value |
-| --------  | ---------------- | ------------------------------------------------------- | ------------- |
-| listView  | ListView         | Stores the listview of List Recommendations             |               |
-| events    | ArrayList<Event> | Stores the events that have to be shown on the ListView |               |
-| eventData | JSONObject       | Stores the events that have to be shown on the ListView |               |
-| idUser    | int              | Stores the id of the user who is logged in              |               |
+| Name      | Type             | Description                                                      | Default Value |
+| --------  | ---------------- | ---------------------------------------------------------------- | ------------- |
+| listView  | ListView         | ListView that shows the list of recommended events for the user  |               |
+| events    | ArrayList<Event> | Stores the events that have to be shown on the ListView          |               |
+| eventData | JSONObject       | Stores the events that have to be shown on the ListView          |               |
+| idUser    | int              | Stores the id of the user who is logged in                       |               |
 
 
 * EventRecommendationDAO
