@@ -60,8 +60,6 @@ Example:
 
 **2.3.** Lines should have less than 80 characters.
 
-**2.4.** If the limit is reached, the line must be broken after a `,` or operator.
-
 Example:
 
     public View onCreateView(LayoutInflater inflater, ViewGroup container,
@@ -78,15 +76,15 @@ Example:
         return view;
     }
 
-**2.5.** The brace should be placed in the same line of the function, loops or conditional structure, and the lock key must be a level behind the code within the braces.
+**2.4.** The brace should be placed in the same line of the function, loops or conditional structure, and the lock key must be a level behind the code within the braces.
 
-**2.6.** There should be spaces around operators, comparators, `=`, `:` and `?`.
+**2.5.** There should be spaces around operators, comparators, `=`, `:` and `?`.
 
-**2.7.** There should be no spaces after `(`, `[` and before `)`, `]`. 
+**2.6.** There should be no spaces after `(`, `[` and before `)`, `]`. 
 
-**2.8.** In loops, there should be one space after semicolons.
+**2.7.** In loops, there should be one space after semicolons.
 
-**2.9.** There should be no spaces after the method name and after `for`, `if`, `else if` and `switch`.
+**2.8.** There should be no spaces after the method name and after `for`, `if`, `else if` and `switch`.
 
 Example:
 
