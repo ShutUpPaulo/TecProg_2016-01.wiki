@@ -29,11 +29,11 @@
 
 | Name           | Type             | Description                                                          | Default Value |
 | -------------- | ---------------- | -------------------------------------------------------------------- | ------------- |
-| idEvent          | int           | Stores the event id |               |
-| SUCCESFULL_UPDATE_MESSAGE          | String           | Stores the sucessfull message for event update    |               |
-| latitude | String       | Stores the event latitude                                         |               
-| longitude | String       | Stores the event longitude                                        |               
-| 
+| idEvent          | int           | Stores the id of the event to be updated |               |
+| SUCCESFULL_UPDATE_MESSAGE          | String           | Stores the successfull message for event update    |               |
+| latitude | String       | Stores the latitude of the event to be updated                                         |               
+| longitude | String       | Stores the longitude of the event to be updated  |               
+| categories | Vector<String>       | Stores the categories of the event to be updated                                |               
 
 ## Methods by class
 
