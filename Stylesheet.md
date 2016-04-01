@@ -6,6 +6,7 @@ This document is a set of code conventions to be used at EuVou project.
 * 2. [[Formatting|Stylesheet#2-formatting]]
 * 3. [[Comments|Stylesheet#3-comments]]
 * 4. [[Good Practices|Stylesheet#4-good-practices]]
+* 5. [[Exception|Stylesheet#5-exception]]
 
 ***
 
