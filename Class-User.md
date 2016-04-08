@@ -3,7 +3,7 @@
 ## Class Attributes
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
-| --------------------------- | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | ID_IS_INVALID | String | Stores an error message of invalid ID | "Id invalido" |
 | NAME_CANT_BE_EMPTY_NAME | String | Stores an error message of an empty text box that should have a name within | "Hey, acho que você está esquecendo de nos dizer seu nome." |
 | NAME_CANT_BE_HIGHER_THAN_50 | String | Stores an error message about excess characters in the field | "Hey, acho que você ultrapassou o número de caracteres permitido para o nome, tente novamente." |
