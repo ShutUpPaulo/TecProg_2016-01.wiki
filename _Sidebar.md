@@ -6,7 +6,7 @@
 
 ##### Identification of Classes and Methods
 
-*[List of variable and methods] (List-of-variable-and-methods)
+* [List of variable and methods] (List-of-variable-and-methods)
 
 ###### Controller Classes
 
@@ -14,6 +14,6 @@
 
 ###### Model Classes
 
-*[User] (Class-User)
+* [User] (Class-User)
 
-*[EventEvaluation] (Class-EventEvaluation)
+* [EventEvaluation] (Class-EventEvaluation)
