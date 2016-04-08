@@ -15,4 +15,5 @@
 ###### Model Classes
 
 *[User] (Class-User)
+
 *[EventEvaluation] (Class-EventEvaluation)
