@@ -23,4 +23,4 @@
 
 * [User] (Class-User)
 
-* [UserEvaluation] (https://github.com/ShutUpPaulo/TecProg_2016-01/blob/c813d0af5b7957097bd30d755cb643b299dd0ed5/documentation/model/UserEvaluation.md)
+* [UserEvaluation] (UserEvaluation)
