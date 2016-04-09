@@ -19,7 +19,7 @@
 
 * [EventEvaluation] (Class-EventEvaluation)
 
-* [Place] (https://github.com/ShutUpPaulo/TecProg_2016-01/blob/c813d0af5b7957097bd30d755cb643b299dd0ed5/documentation/model/Place.md)
+* [Place] (Place)
 
 * [User] (Class-User)
 
