@@ -15,6 +15,8 @@
 
 ###### DAO Classes
 
+* [UserDAO] (UserDAO)
+
 ###### Model Classes
 
 * [EventEvaluation] (Class-EventEvaluation)
