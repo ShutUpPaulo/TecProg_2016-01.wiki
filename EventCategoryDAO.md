@@ -6,7 +6,7 @@ No attributes
 
 ## Methods
 
-### EventCateogryDAO
+### EventCategoryDAO
 
 **Return type:** Constructor
 
