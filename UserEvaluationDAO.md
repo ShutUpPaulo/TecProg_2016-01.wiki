@@ -37,7 +37,7 @@ No attributes
 
 **Description:** Method that search the evaluation of an user, given by another user
 
-#### evaluateUser attributes
+#### searchUserEvaluation attributes
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
