@@ -19,6 +19,8 @@
 
 * [EventCategoryDAO] (EventCategoryDAO)
 
+* [UserEvaluationDAO] (UserEvaluationDAO)
+
 ###### Model Classes
 
 * [EventEvaluation] (Class-EventEvaluation)
