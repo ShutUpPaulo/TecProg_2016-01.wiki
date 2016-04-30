@@ -22,13 +22,13 @@ No attributes
 
 **Description:** 
 
-### save
+### saveUser
 
 **Return type:** String
 
 **Arguments:** User user
 
-**Description:** Method that executes the query to save an user in the database 
+**Description:** Method that executes the query to save an user at database.
 
 ### searchUserById
 
@@ -36,31 +36,39 @@ No attributes
 
 **Arguments:** int idUser
 
-**Description:** Method that searches an user in database through his id 
+**Description:** Method that searches an user at database through his id.
 
-### delete
+### deleteUserByUsername
+
+**Return type:** String
+
+**Arguments:** String username
+
+**Description:** Method that executes the query to delete an user at database using his username.
+
+### deleteUserById
 
 **Return type:** String
 
 **Arguments:** int idUser
 
-**Description:** Method that executes the query to delete an user in the database  
+**Description:** Method used to execute the query to delete an user at database using his id.
 
-### update
+### updateUser
 
 **Return type:** String
 
 **Arguments:** User user
 
-**Description:** Method that updates the user information in the database
+**Description:** Method that updates the user information at database.
 
-### disableUser
+### disableUserById
 
 **Return type:** String
 
 **Arguments:** int idUser
 
-**Description:** Method that updates the user status to disabled in the database
+**Description:** Method that updates the user status to disabled at database.
 
 ### searchUserByUsername
 
@@ -68,7 +76,7 @@ No attributes
 
 **Arguments:** String username
 
-**Description:** Method that searches an user in database through his username 
+**Description:** Method that searches an user in database through his username. 
 
 ### searchUserByName
 
@@ -76,4 +84,4 @@ No attributes
 
 **Arguments:** String name
 
-**Description:** Method that searches to users in database by name 
+**Description:** Method that searches to users at database by his name.
