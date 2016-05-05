@@ -12,53 +12,107 @@ This document is a set of code conventions to be used at EuVou project.
 
 #### 1. Naming
 
-**1.1.** Use Camel Case to name attributes.
+**1.1.** Use camelCase to name attributes.
 
-**1.2.** Use Camel Case to name methods and parameters.
+``` Java
 
-_Camel Case_ is a naming convention to write words and phrases, in which the first word is initialized by lower case letter, and the others words beggins with a capital letter, and are united without whitespaces.
+    //good example
+    private bool isUserLoggedIn;
 
-Attribute declaration example:
+    //bad example
+    private bool isuserloggedin;
 
-    private int idUser;
+```
+
+**1.2.** Use camelCase to name methods and parameters.
+
+``` Java
+
+    //good example
+    private void setCurrentUserId(int currentUserId){
+        this.currentUserId = currentUserId;
+    }
+
+    //bad example
+    private void setcurrentuserid(int currentuserid){
+        this.currentUserId = currentUserId;
+    }
+```
 
 **1.3.** The method name should represent what it does, using a verb.
 
-Method naming example:
+``` Java
 
-    public String searchUserById(int idUser){
-        return this.executeConsult("SELECT * from vw_user WHERE idUser="+idUser+"").toString();
+    //good example
+    private void registerUser(User user){
+        UserDAO userDAO = new UserDAO(getActivity());
+
+        userDAO.saveUser(user);
     }
 
-**1.4.** Use Pascal Case to name classes.
+    //bad example
+    private void userRegistration(User user){
+        UserDAO userDAO = new UserDAO(getActivity());
 
-_Pascal Case_ is a naming convention like Camel Case, but the first word beggins with a capital letter. This convention will be used for naming classes in this project.
+        userDAO.saveUser(user);
+    }
 
-Class example: 
+```
 
+**1.4.** Use PascalCase to name classes.
+
+``` Java
+
+    //good example
     public class EventException extends Exception{
         public EventException(String message){
             super(message);
         }
     }
 
-**1.5.** Use meaningful names to naming attributes. Abreviattions should not be used.
+    //bad example
+    public class eventexception extends Exception{
+        public EventException(String message){
+            super(message);
+        }
+    }
+```
 
-Example:
+**1.5.** Use meaningful names to naming attributes. Abbreviations should not be used.
 
-    private boolean isUsernameValid;
-    private String birthDate;
+``` Java
+
+    //good example
+    private EditText birthDateField;
+
+    //bad example
+    private EditText bdField;
+
+```
 
 **1.6.**  There should be no attributes names with just one character, like `a`, `b`, `c`. Except the character `i` in loopings. 
 
-**1.7.** Constants should be written in Screaming Snake Case.
+``` Java
 
-_Screaming Snake Case_ is a naming convention to write words and phrases, in which the words are separated with one underscore character, no spaces, and all letters are in uppercase.
+    //good example
+    private View top5RankView;
 
-Example:
+    //bad example
+    private View v;
 
+```
+
+**1.7.** Constants should be written in SCREAMING_SNAKE_CASE.
+
+``` Java
+
+    //good example
     private int USER_STATUS;
 
+    //bad example
+    private int USERSTATUS;
+
+```
 
 **[[Back to top|Stylesheet#stylesheet]]**
 
