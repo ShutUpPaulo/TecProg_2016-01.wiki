@@ -59,7 +59,7 @@ This document is a set of code conventions to be used at EuVou project.
 
 ```
 
-**1.4.** Use PascalCase to name classes.
+**1.4.** Use PascalCase to name classes and interfaces.
 
 ``` Java
 
@@ -111,6 +111,18 @@ This document is a set of code conventions to be used at EuVou project.
 
     //bad example
     private int USERSTATUS;
+
+```
+
+**1.8.** Treat acronyms as words.
+
+``` Java
+
+    //good example
+    private String urlQuery;
+
+    //bad example
+    private String URLQuery;
 
 ```
 
