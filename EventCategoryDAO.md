@@ -10,20 +10,21 @@ No attributes
 
 **Return type:** Constructor
 
-**Arguments:** Activity currentActivity
+**Arguments:** Activity currentActivity - Current activity to show message of connection problem
 
-**Description:** 
+**Description:** Required constructor to instantiate a fragment object
 
 ### searchCategoriesByEventId
 
-**Return type:** JSONObject
+**Return type:** JSONObject - Data of the categories of the event
 
-**Arguments:** int idEvent
+**Arguments:** int idEvent - Identifier of the event
 
-**Description:** Method that searches the event categories through his id 
+**Description:** Method that searches the categories of an event with a given identifier 
 
 #### searchCategoriesByEventId attributes
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | QUERY | String | Stores the query to search the categories of a given event in database | "SELECT idCategory FROM event_category WHERE idEvent = " + idEvent |
+| eventCategoriesQueryResult | JSONObject | Stores the result of the search that contains the data of the event categories |
