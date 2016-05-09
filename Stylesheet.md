@@ -132,31 +132,118 @@ This document is a set of code conventions to be used at EuVou project.
 
 **2.1.** Use TAB to indent, with size 4.
 
+``` Java
+    
+    //good example
+    public Integer getEvaluation(){
+        return evaluation;
+    }
+
+    //bad example
+    public Integer getEvaluation(){
+    return evaluation;
+    }
+
+```
+
 **2.2.** Use a blank line to separate logic groups.
+
+``` Java
+
+    //good example
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu){
+        getMenuInflater().inflate(R.menu.menu_event_consultation, menu);
+        actionBar = getSupportActionBar();
+
+        setSearchBar(menu);
+        configActionBar();
+
+        radioGroup = (RadioGroup) findViewById(R.id.search_radio_group);
+        radioGroup.setOnCheckedChangeListener(this);
+        return true;
+    }
+
+    //bad example
+    @Override
+    public boolean onCreateOptionsMenu(Menu menu){
+        getMenuInflater().inflate(R.menu.menu_event_consultation, menu);
+        actionBar = getSupportActionBar();
+        setSearchBar(menu);
+        configActionBar();
+        radioGroup = (RadioGroup) findViewById(R.id.search_radio_group);
+        radioGroup.setOnCheckedChangeListener(this);
+        return true;
+    }
+
+```
 
 **2.3.** Lines should have less than 90 characters.
 
-Example:
+``` Java
 
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState){
+    //good expample
+    if(userEvaluationInDataBase == null){
+            query = "INSERT INTO evaluate_user(grade, idUser, idUserEvaluated) VALUES (" +
+                    "\"" + evaluation.getUserRating() + "\"," +
+                    "\"" + evaluation.getIdUserLoggedIn() + "\"," +
+                    "\"" + evaluation.getIdUserEvaluated() + "\")";
+        }  
 
-        View view = inflater.inflate(R.layout.fragment_disable_account, container, false);
+    //bad example
+    if(userEvaluationInDataBase == null){
+            query = "INSERT INTO evaluate_user(grade, idUser, idUserEvaluated) VALUES (" \"" + evaluation.getUserRating() + "\","\"" + evaluation.getIdUserLoggedIn() + "\"," ,"\"" evaluation.getIdUserEvaluated() + "\")";
 
-        Button yesButton = (Button)view.findViewById(R.id.button_yes_id);
-        yesButton.setOnClickListener(this);
-
-        Button noButton = (Button)view.findViewById(R.id.button_no_id);
-        noButton.setOnClickListener(this);
-
-        return view;
-    }
+```
 
 **2.4.** The opening brace must be in the same line of the function, loops or conditional structure, and the closing brace must be in a level behind the code.
 
+``` Java
+
+    //good example
+    public Vector<String> getCategory(){
+        return category;
+    }
+
+    //bad example
+    public Vector<String> getCategory()
+    {
+        return category;
+    }
+
+```
+
 **2.5.** There should be spaces around operators, comparators, `=`, `:` and `?`.
 
-**2.6.** There should be no spaces after `(`, `[` and before `)`, `]`. 
+``` Java
+    
+    //good example
+    private void setIdOwner(int idOwner){
+        this.idOwner = idOwner;
+    }
+
+    //bad example
+    private void setIdOwner(int idOwner){
+        this.idOwner=idOwner;
+    }
+
+```
+
+**2.6.** There should be no spaces after `(`, `[` and before `)`, `]`.
+
+``` Java
+
+    //good example
+    private void setPrice(Integer price){
+        this.price=price;
+    }
+
+    //bad example
+    private void setPrice  ( Integer price ) {
+        this.price = price;
+    }
+
+``` 
 
 **2.7.** In loops, there should be one space after semicolons.
 
