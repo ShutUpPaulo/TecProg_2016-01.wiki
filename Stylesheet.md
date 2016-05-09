@@ -178,7 +178,7 @@ This document is a set of code conventions to be used at EuVou project.
 
 ```
 
-**2.3.** Lines should have less than 90 characters.
+**2.3.** Lines should have less than 100 characters.
 
 ``` Java
 
@@ -366,25 +366,4 @@ Example:
 Example:
 
     public String deleteEvent(Event event){ 
-        return this.executeQuery("DELETE FROM tb_event WHERE idEvent ="+event.getIdEvent()); 
-    }
-
-**4.4.** Every `if` must have a corresponding `else`.
-
-**4.5.** The main flow must be in the `if` and the alternative flow must be in the `else`
-
-Example:
-
-    if(idUser != -1){
-        fillList();
-    }else{
-        Toast.makeText(getActivity().getBaseContext(), "Sem eventos recomendados!", Toast.LENGTH_LONG).show();
-    }
-
-#### 5. Exception
-
-**5.1.** In a `catch`, should be capted the specific exception, not the generic.
-
-
-
- **[[Back to top|Stylesheet#stylesheet]]**
+        return this.executeQuery("DELETE FROM tb
