@@ -1,28 +1,40 @@
 # Class  ShowPlaceRank
 
-## Class Attributes
+## 1. Class Attributes
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | places | ArrayList<<Place>> | Stores the places to be displayed at the ranking | |
 
-## Methods
+## 2. Methods
 
-### ShowPlaceRank
+### 2.1 ShowPlaceRank
 
-**Return type:** Constructor
+### 2.1.1. Description:
 
-**Arguments:** No arguments
+  * Constructor to instantiate a ShowPlaceRank object
 
-**Description:** Constructor to instantiate an ShowPlaceRank object
+### 2.1.2. Arguments:
 
-### onCreate
+  * No arguments
 
-**Return type:** void
+### 2.1.3. Return:
 
-**Arguments:** Bundle savedInstanceState - If the activity is being re-initialized after previously being shut down then this Bundle contains the data it most recently supplied in
+* **Type:** Constructor
 
-**Description:** Overridden method that calls the parent onCreate to setup the activity view that contains the fragment
+### 2.2 onCreate
+
+### 2.2.1. Description:
+
+  * Overridden method that calls the parent onCreate to setup the activity view that contains the fragment
+
+### 2.2.2. Arguments:
+
+  * **Bundle savedInstanceState:**  If non-null, this fragment is being re-constructed from a previous saved state as given here
+
+### 2.2.3. Return:
+
+* **Type:** void
 
 ### onCreateView
 
