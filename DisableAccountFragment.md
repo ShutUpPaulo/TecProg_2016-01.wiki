@@ -51,21 +51,21 @@
 | noButton | Button | Button which cancels disabling the user |   \* \* \* |
 
 
-## 2.7. onClick
+## 2.3. onClick
 
-### 2.7.1. Description:
+### 2.3.1. Description:
 
   * Disable the account when the user clicks on the yes button or comes back to the previous
 
-### 2.7.2. Return:
+### 2.3.2. Return:
 
   * **Type:** Void
 
-### 2.7.3. Arguments:
+### 2.3.3. Arguments:
 
   * **View view:** Current clicked view
 
-### 2.7.4. Variables:
+### 2.3.4. Variables:
 
 | Name | Type | Description | Default Value |
 | ---- | ---- | ----------- | ------------- |
