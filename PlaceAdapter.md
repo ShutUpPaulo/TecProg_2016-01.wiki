@@ -35,8 +35,8 @@
 
 ### 2.2.3. Return:
 
-  * **Type:** View
-  * **Description:** Updated view
+  * **Type:* View
+  * **Description:* Updated view
 
 ### 2.2.4. Variables:
 
@@ -58,8 +58,8 @@
 
 ### 2.3.3. Return:
 
-  * **Type:** String
-  * **Description:** Name of the place reduced
+  * **Type:* String
+  * **Description:* Name of the place reduced
 
 ### 2.3.4. Variables:
 
