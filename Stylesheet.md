@@ -483,3 +483,9 @@ This document is a set of code conventions to be used at EuVou project.
         return userEvaluation;
     }
 ```
+
+#### 5. Exceptions
+
+**5.1.** Exceptions should not be ignored.
+
+**5.2.** Generic exception should not be catched.
