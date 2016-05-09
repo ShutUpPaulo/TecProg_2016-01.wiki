@@ -42,8 +42,8 @@ Bundle savedInstanceState - If non-null, this fragment is being re-constructed f
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| View | rankingView | Stores the view of the fragment obtained through the layout XML | |
-| ListView | listToBeFilled | List to be filled with the places that make up the ranking  | |
+| rankingView | View | Stores the view of the fragment obtained through the layout XML | |
+| listToBeFilled | ListView | List to be filled with the places that make up the ranking  | |
 
 ### fillList
 
@@ -117,8 +117,8 @@ long id - The row identifier of the item that was clicked
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| intent | Intent | Intent object that allows the data transmission of the place clicked on list to the activity that shows this place information  | |
-| Bundle | placeInfoBundle | Bundle object that stores the data of the place clicked to be saved in Intent  | |
+| Intent | intent | Intent object that allows the data transmission of the place clicked on list to the activity that shows this place information  | |
+| placeInfoBundle | Bundle | Bundle object that stores the data of the place clicked to be saved in Intent  | |
 
 ### getPlaceInfoAsBundle
 
@@ -132,4 +132,4 @@ long id - The row identifier of the item that was clicked
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| Bundle | placeInfo | Bundle object that stores the data of the place clicked  | |
+| placeInfo | Bundle | Bundle object that stores the data of the place clicked  | |
