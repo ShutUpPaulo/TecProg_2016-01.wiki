@@ -51,3 +51,15 @@
 | idUserLoggedIn | int         | ID of the user logged in | |
 | eventList | List<Map<String, String>>         | List of the events to be shown in the listView | |
 | simpleAdapter | SimpleAdapter         | Adapts the items of eventList to the listView | |
+
+### createEvent
+
+**Return type:** HashMap<String, String>
+
+**Arguments:** String name, String number
+
+**Description:** Creates a event
+
+| Name               | Type             | Description                                                                                                                             | Default Value |
+| ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| HashMap<String, String> | eventName         | HashMap where the event will be stored | |
