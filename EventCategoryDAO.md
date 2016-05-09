@@ -12,7 +12,7 @@ No attributes
 
 **Arguments:** Activity currentActivity - Current activity to show message of connection problem
 
-**Description:** Required constructor to instantiate a fragment object
+**Description:** Constructor to instantiate an EventCategoryDAO object
 
 ### searchCategoriesByEventId
 
