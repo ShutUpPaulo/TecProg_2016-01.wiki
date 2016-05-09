@@ -37,3 +37,17 @@
 | Name               | Type             | Description                                                                                                                             | Default Value |
 | ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------|---------------|
 | view| View         | Object of View that receives the Fragment view through the XML| |
+
+### populateList
+
+**Return type:** void
+
+**Arguments:**
+
+**Description:** Populates a ArrayList with the events created by the user logged in
+
+| Name               | Type             | Description                                                                                                                             | Default Value |
+| ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| view| View         | Object of View that receives the Fragment view through the XML| |
+| view| View         | Object of View that receives the Fragment view through the XML| |
+| view| View         | Object of View that receives the Fragment view through the XML| |
