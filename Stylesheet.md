@@ -406,8 +406,9 @@ This document is a set of code conventions to be used at EuVou project.
 
 **4.1.** Numbers or strings can not be used to indicate discret values.
 
-Example:
-
+``` Java
+    
+    //good example
     enum Position{
        Museu, 
        Parque,
@@ -433,16 +434,52 @@ Example:
             category = "Unidade";
             break;
     }
- 
-**4.2.** Use constants instead of fixed numbers in the code.
-
-Example:
     
-    private final int LOGGED_OUT = -1;
+
+    //bad example
+    switch (position){
+        case 1:
+            aux = "Museu";
+            break;
+        case 2:
+            aux = "Parque";
+            break;
+        case 3:
+            aux = "Teatro";
+            break;
+        case 4:
+            aux = "shop";
+            break;
+        case 5:
+            aux = "Unidade";
+            break;
+    }
+```
+
+**4.2.** Use constants instead of fixed numbers and strings in the code.
+
+``` Java
+    
+    //good example
+    private final Double INVALID_LATITUDE = Double.valueOf(91);
+    private Double latitude = INVALID_LATITUDE;
+
+    //bad example
+    private Double latitude = Double.valueOf(91);
+```
 
 **4.3.** A method must do only one task.
 
-Example:
+``` Java
+    
+    //good example
+    public JSONObject searchUserEvaluation(int userEvaluatedtId, int userId){
 
-    public String deleteEvent(Event event){ 
-        return this.executeQuery("DELETE FROM tb
+        final String QUERY = "SELECT * FROM evaluate_user WHERE idUser = \"" + userId
+                + "\" AND idUserEvaluated = " + userEvaluatedtId;
+
+        JSONObject userEvaluation = executeConsult(QUERY);
+
+        return userEvaluation;
+    }
+```
