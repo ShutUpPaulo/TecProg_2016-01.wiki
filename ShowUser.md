@@ -4,8 +4,9 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| userEvaluatedId | String | Stores the identifier of the user who has your information shown and can be evaluated | |
-| currentUserId | int | Stores the identifier of the user logged in | |
+| INVALID_IDENTIFIER | final int | Stores a invalid identifier to initialize identifier variables | -2 |
+| userEvaluatedId | String | Stores the identifier of the user who has your information shown and can be evaluated | INVALID_IDENTIFIER |
+| currentUserId | int | Stores the identifier of the user logged in | INVALID_IDENTIFIER |
 
 ## 2. Methods
 
@@ -160,10 +161,9 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| userNameTextView | TextView | TextView that shows the name of the user |  |
+| userNameTextView | TextView | TextView that shows the name of the user | \* \* \*  |
 | userDateTextView | TextView| TextView that shows the birth date of the user  | \* \* \* |
 | userMailTextView | TextView | TextView that shows the mail of the user | \* \* \* |
-
 
 ## 2.8. getUserLoginStatus
 
@@ -253,5 +253,4 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| stars | LayerDrawable | Stars of the rating bar to have their color set
- |  |
+| stars | LayerDrawable | Stars of the rating bar to have their color set | \* \* \* |
