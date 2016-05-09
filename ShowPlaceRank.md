@@ -6,9 +6,9 @@
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | places | ArrayList<<Place>> | Stores the places to be displayed at the ranking | |
 
-## 2. Methods
+# 2. Methods
 
-### 2.1 ShowPlaceRank
+## 2.1 ShowPlaceRank
 
 ### 2.1.1. Description:
 
@@ -22,7 +22,7 @@
 
 * **Type:** Constructor
 
-### 2.2 onCreate
+## 2.2 onCreate
 
 ### 2.2.1. Description:
 
