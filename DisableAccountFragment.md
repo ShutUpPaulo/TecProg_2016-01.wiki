@@ -48,3 +48,4 @@
 | ---- | ---- | ----------- | ------------- |
 | view | View | Object of View that receives the Fragment view through the XML | \* \* \* |
 | yesButton | Button | Button which disables the account of the user logged in |   \* \* \* |
+| noButton | Button | Button which cancels disabling the user |   \* \* \* |
