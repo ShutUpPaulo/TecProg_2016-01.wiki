@@ -115,7 +115,7 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| userDAO | UserDAO | Object that allows access the DAO method to search user information at database |  |
+| userDAO | UserDAO | Object that allows access the DAO method to search user information at database | \* \* \* |
 | userData | JSONObject| Stores the result of the search that contains the user information  | \* \* \* |
 
 ## 2.6. setEvaluationAtRatingBar
@@ -136,7 +136,7 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| userEvaluationDAO | UserEvaluationDAO | Object that allows access the DAO method to search an user evaluation at database |  |
+| userEvaluationDAO | UserEvaluationDAO | Object that allows access the DAO method to search an user evaluation at database | \* \* \* |
 | userEvaluationAtDataBase | JSONObject| Stores the result of the search that contains the data of the user evaluation if the user already has, or null if he has not  | \* \* \* |
 | currentEvaluation | Float | Stores the user evaluation as float obtained through the data stored in the JSONObject userEvaluationAtDataBase | \* \* \* |
 
