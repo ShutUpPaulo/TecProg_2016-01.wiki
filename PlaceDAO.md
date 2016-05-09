@@ -27,7 +27,7 @@ No attributes
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | QUERY | String | Stores the query to search places with the given part of name | "SELECT * FROM vw_place WHERE namePlace LIKE '%" + name + "%'" |
-| placeByPartNameQueryResult | JSONObject | Stores the result of the search that contains the data of the places which the name contains the give part of name |
+| placeByPartNameQueryResult | JSONObject | Stores the result of the search that contains the data of the places which the name contains the given part of name |
 
 ### searchAllPlaces
 
