@@ -14,8 +14,8 @@
 
 ### 2.1.2. Arguments:
 
-  * **Context context:* Context of place adapter
-  * **List<Places> places:* List of given places
+  * **Context context:** Context of place adapter
+  * **List<Places> places:** List of given places
 
 ### 2.1.3. Return:
 
@@ -29,14 +29,14 @@
 
 ### 2.2.2. Arguments:
 
-  * **int position:* Position of the View
-  * **View convertView:* Old view that will be reused
-  * **ViewGroup parent:* Parent that this view will be attached to
+  * **int position:** Position of the View
+  * **View convertView:** Old view that will be reused
+  * **ViewGroup parent:** Parent that this view will be attached to
 
 ### 2.2.3. Return:
 
-  * **Type:* View
-  * **Description:* Updated view
+  * **Type:** View
+  * **Description:** Updated view
 
 ### 2.2.4. Variables:
 
@@ -54,12 +54,12 @@
 
 ### 2.3.2. Arguments:
 
-  * **String placeName:* Name of the place
+  * **String placeName:** Name of the place
 
 ### 2.3.3. Return:
 
-  * **Type:* String
-  * **Description:* Name of the place reduced
+  * **Type:** String
+  * **Description:** Name of the place reduced
 
 ### 2.3.4. Variables:
 
