@@ -247,6 +247,25 @@ This document is a set of code conventions to be used at EuVou project.
 
 **2.7.** In loops, there should be one space after semicolons.
 
+``` Java
+
+    //good example
+    private void setCategory(Vector<String> category) throws EventException{
+        if(category!=null && !category.isEmpty()){
+            this.category = category;
+        }else{
+         \´´   throw  new EventException(CATEGORY_IS_INVALID);
+        }
+    }
+
+    //bad example
+    private void setCategory(Vector<String> category) throws EventException{
+        if(category!=null && !category.isEmpty()){
+            this.category = category;
+        }else{throw  new EventException(CATEGORY_IS_INVALID);};
+        }
+
+```
 **2.8.** There should be no spaces after the method name and after `for`, `if`, `else if` and `switch`.
 
 Example:
@@ -292,6 +311,7 @@ Example of comment with more than one line:
 **3.7.** Must be placed @Override before all the methods overriden.
 
 Example:
+    
 
     @Override 
     protected void onCreate(Bundle savedInstanceState){ 
