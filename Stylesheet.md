@@ -250,20 +250,38 @@ This document is a set of code conventions to be used at EuVou project.
 ``` Java
 
     //good example
-    private void setCategory(Vector<String> category) throws EventException{
-        if(category!=null && !category.isEmpty()){
-            this.category = category;
-        }else{
-         \´´   throw  new EventException(CATEGORY_IS_INVALID);
-        }
-    }
+    for(int i = 0; i < placesDataSize; i++){
+
+               ...
+
+                Place aux = new Place(idPlace,placeName, placeEvaluate, placeLongitude,
+                        placeLatitude, placeOperationTime, placeDescription, placeAddress,
+                        placePhone);
+
+                int placesArrayListSize = places.size();
+
+                places.add(aux);
+
+                assert places.size() == placesArrayListSize + 1;
+                assert places.get(placesArrayListSize) == aux;
+     }
 
     //bad example
-    private void setCategory(Vector<String> category) throws EventException{
-        if(category!=null && !category.isEmpty()){
-            this.category = category;
-        }else{throw  new EventException(CATEGORY_IS_INVALID);};
-        }
+    for(int i=0;i<placesDataSize;i++){
+
+               ...
+
+                Place aux = new Place(idPlace,placeName, placeEvaluate, placeLongitude,
+                        placeLatitude, placeOperationTime, placeDescription, placeAddress,
+                        placePhone);
+
+                int placesArrayListSize = places.size();
+
+                places.add(aux);
+
+                assert places.size() == placesArrayListSize + 1;
+                assert places.get(placesArrayListSize) == aux;
+    }
 
 ```
 **2.8.** There should be no spaces after the method name and after `for`, `if`, `else if` and `switch`.
