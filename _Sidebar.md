@@ -11,6 +11,8 @@
 
 * [EditOrRemoveFragment] (EditOrRemoveFragment)
 
+* [ShowPlaceRank] (ShowPlaceRank)
+
 ###### DAO Classes
 
 * [PlaceDAO] (PlaceDAO)
