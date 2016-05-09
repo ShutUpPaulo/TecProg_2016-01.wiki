@@ -15,6 +15,8 @@
 
 * [ShowPlaceRank] (ShowPlaceRank)
 
+* [ListEvents] (ListEvents)
+
 ###### DAO Classes
 
 * [PlaceDAO] (PlaceDAO)
