@@ -286,11 +286,39 @@ This document is a set of code conventions to be used at EuVou project.
 ```
 **2.8.** There should be no spaces after the method name and after `for`, `if`, `else if` and `switch`.
 
-Example:
+``` Java
 
-            for(int i = 1; i < eventCategories.length; ++i){
-                text += (", " + eventCategories[i]);
-            }
+    //good example
+    private boolean getUserLoginStatus(){
+       boolean isUserLoggedIn = false;
+       LoginUtility loginUtility = new LoginUtility(this.getActivity());
+
+       if(loginUtility.hasUserLoggedIn()){
+            isUserLoggedIn = true;
+        }
+        else{
+            isUserLoggedIn = false;
+        }
+        
+        return isUserLoggedIn;
+    }
+
+    //bad example
+    private boolean getUserLoginStatus () {
+       boolean isUserLoggedIn = false;
+       LoginUtility loginUtility = new LoginUtility(this.getActivity());
+
+       if(loginUtility.hasUserLoggedIn()) {
+            isUserLoggedIn = true;
+        }
+        else {
+            isUserLoggedIn = false;
+        }
+        
+        return isUserLoggedIn;
+    }
+
+```
 
 
 **[[Back to top|Stylesheet#stylesheet]]**
@@ -299,15 +327,50 @@ Example:
 
 **3.1.** The comments should have the same indentation as the code.
 
-**3.2.** The comments should start with uppercase and be ended by a end point.
+``` Java
+    
+    //good example
+    //Sets the required adapter to adapt items of the places array in items of the places list
+    PlaceAdapter placeAdapter = new PlaceAdapter(getActivity(),places);
 
-**3.3.** It is necessary to explain (in a comment) the reason of initial value of declared attributes.
+    //bad example
+    //Sets the required adapter to adapt items of the places array in items of the places list
+        PlaceAdapter placeAdapter = new PlaceAdapter(getActivity(),places);
 
-**3.4.** The comments should be written in the language used in the code.
+```
 
-**3.5.** It has to be used `//` to comments with just one line and `/*` ... `*/` to comments with more than one line.
+**3.2.** The comments should start with uppercase.
 
-**3.6.** It is necessary to put one blank space after the opening of a comment and after the ending of the comment in case of comments with more than one line.
+``` Java
+    
+    //good example
+    //Saves the user evaluation set at database
+    UserEvaluationDAO userEvaluationDAO = new UserEvaluationDAO(getActivity());
+
+    //bad example
+    //saves the user evaluation set at database
+    UserEvaluationDAO userEvaluationDAO = new UserEvaluationDAO(getActivity());
+
+```
+
+**3.3.** The comments should be written in the language used in the code.
+
+**3.4.** It has to be used `//` to comments with just one line and `/*` ... `*/` to comments with more than one line.
+
+``` Java
+    
+    //good example
+    /**
+    * File: ShowTop5Ranking.java
+    * Purpose: Show the five places with better evaluation
+    */
+
+    //bad example
+    //File: ShowTop5Ranking.java
+    //Purpose: Show the five places with better evaluation
+```
+
+**3.5.** It is necessary to put one blank space after the opening of a comment and after the ending of the comment in case of comments with more than one line.
 
 Example of comment with just one line:
 
