@@ -5,9 +5,7 @@
 
 * [Stylesheet] (Stylesheet)
 
-##### Identification of Classes and Methods
-
-* [List of variable and methods] (List-of-variable-and-methods)
+##### Description of Classes, Methods and Attributes
 
 ###### Controller Classes
 
