@@ -58,9 +58,9 @@
 
 ### 2.3.2. Arguments:
 
-  * ** RatingBar ratingBar:** The RatingBar whose rating has changed
-  * ** float rating:** The current rating (Must be >=0 and <=5)
-  * ** boolean fromUser:** True if the rating change was initiated by a user's touch gesture or arrow key/horizontal trackbell movement
+  * **RatingBar ratingBar:** The RatingBar whose rating has changed
+  * **float rating:** The current rating (Must be >=0 and <=5)
+  * **boolean fromUser:** True if the rating change was initiated by a user's touch gesture or arrow key/horizontal trackbell movement
 
 ### 2.3.3. Return:
 
@@ -81,9 +81,9 @@
 
 ### 2.4.2. Arguments:
 
-  * ** Float rating:** Evaluation given to the user (Must be >=0 and <=5)
-  * ** Integer userId:** Identifier of the evaluator user
-  * ** Integer userEvaluatedId:** Identifier of the user evaluated
+  * **Float rating:** Evaluation given to the user (Must be >=0 and <=5)
+  * **Integer userId:** Identifier of the evaluator user
+  * **Integer userEvaluatedId:** Identifier of the user evaluated
 
 ### 2.4.3. Return:
 
@@ -103,9 +103,9 @@
 
 ### 2.5.2. Arguments:
 
-  * ** String userName:** String to stores the name of the user
-  * ** String userBirthDate:** String to stores the birth date of the user
-  * ** String userMail:** String to stores the mail of the user
+  * **String userName:** String to stores the name of the user
+  * **String userBirthDate:** String to stores the birth date of the user
+  * **String userMail:** String to stores the mail of the user
 
 ### 2.5.3. Return:
 
@@ -126,7 +126,7 @@
 
 ### 2.6.2. Arguments:
 
-  * ** RatingBar ratingBar:** RatingBar to sets the evaluation
+  * **RatingBar ratingBar:** RatingBar to sets the evaluation
 
 ### 2.6.3. Return:
 
@@ -148,10 +148,10 @@
 
 ### 2.7.2. Arguments:
 
-  * ** View showUserView:** View that contains the TextViews
-  * ** String userName:** Name to be set at the text view that shows the user name
-  * ** String userBirthDate:** Date to be set at the text view that shows the user birth date
-  * ** String userMail:** Mail to be set at the text view that shows the user mail
+  * **View showUserView:** View that contains the TextViews
+  * **String userName:** Name to be set at the text view that shows the user name
+  * **String userBirthDate:** Date to be set at the text view that shows the user birth date
+  * **String userMail:** Mail to be set at the text view that shows the user mail
 
 ### 2.7.3. Return:
 
@@ -229,10 +229,8 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| LOGGED_IN_MESSAGE | final String | Message to be displayed at the rating bar label for the users logged in
- | "Sua avaliação:" |
-| LOGGED_OUT_MESSAGE | final String | Message to be displayed at the rating bar label for the users logged out
- | "Faça login para avaliar este usuário!" |
+| LOGGED_IN_MESSAGE | final String | Message to be displayed at the rating bar label for the users logged in | "Sua avaliação:" |
+| LOGGED_OUT_MESSAGE | final String | Message to be displayed at the rating bar label for the users logged out | "Faça login para avaliar este usuário!" |
 | ratingBar | RatingBar | Rating bar to be configured | \* \* \* |
 
 ## 2.11. setRatingBarStyle
