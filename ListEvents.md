@@ -25,3 +25,15 @@
 **Arguments:** Bundle savedInstanteState
 
 **Description:** Calls the parent onCreate to setup the activity view that contains this fragment
+
+### onCreateView
+
+**Return type:** View
+
+**Arguments:** LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState
+
+**Description:** Creates and returns the view hierarchy associated with the fragment
+
+| Name               | Type             | Description                                                                                                                             | Default Value |
+| ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------|---------------|
+| view| View         | Object of View that receives the Fragment view through the XML| |
