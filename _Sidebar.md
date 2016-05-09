@@ -21,6 +21,8 @@
 
 * [ListEvents] (ListEvents)
 
+* [DisableAccountFragment] (DisableAccountFragment)
+
 ###### DAO Classes
 
 * [PlaceDAO] (PlaceDAO)
