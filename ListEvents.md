@@ -48,6 +48,6 @@
 
 | Name               | Type             | Description                                                                                                                             | Default Value |
 | ------------------ | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| view| View         | Object of View that receives the Fragment view through the XML| |
-| view| View         | Object of View that receives the Fragment view through the XML| |
-| view| View         | Object of View that receives the Fragment view through the XML| |
+| idUserLoggedIn | int         | ID of the user logged in | |
+| eventList | List<Map<String, String>>         | List of the events to be shown in the listView | |
+| simpleAdapter | SimpleAdapter         | Adapts the items of eventList to the listView | |
