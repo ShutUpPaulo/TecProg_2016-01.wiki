@@ -13,7 +13,11 @@
 
 * [RegisterFragment] (RegisterFragment)
 
+* [ShowUser] (ShowUser)
+
 * [ShowPlaceRank] (ShowPlaceRank)
+
+* [ShowTop5Ranking] (ShowTop5Ranking)
 
 * [ListEvents] (ListEvents)
 
