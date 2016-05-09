@@ -372,34 +372,32 @@ This document is a set of code conventions to be used at EuVou project.
 
 **3.5.** It is necessary to put one blank space after the opening of a comment and after the ending of the comment in case of comments with more than one line.
 
-Example of comment with just one line:
-
-    // Inflating menu for logged users.
-    if(USER_STATUS != LOGGED_OUT){
-      inflater.inflate(R.menu.home_page_logged_in, menu);
-    }
-
-Example of comment with more than one line:
-
+``` Java
+    
+    //good example
     /* Gets user's ID by username. 
        OBS: IT'S ASSUMED THAT USERNAME DOES EXIST. */
-    public int getUserId(String username) throws org.json.JSONException{
-        UserDAO userDAO = new UserDAO(this.activity);
-        JSONObject jsonObject = userDAO.searchUserByUsername(username);
-        return Integer.parseInt(jsonObject.getJSONObject("0").getString(COLUMN_USER_ID));
-    }
 
-**3.7.** Must be placed @Override before all the methods overriden.
+    //bad example
+    /*Gets user's ID by username. 
+       OBS: IT'S ASSUMED THAT USERNAME DOES EXIST.*/
+```
 
-Example:
+**3.6.** Must be placed @Override before all the methods overridden.
+
+``` Java
     
-
-    @Override 
-    protected void onCreate(Bundle savedInstanceState){ 
-        super.onCreate(savedInstanceState); 
-        setContentView(R.layout.activity_search_user); 
+    //good example
+    @Override
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
     }
 
+    //bad example
+    public void onCreate(Bundle savedInstanceState){
+        super.onCreate(savedInstanceState);
+    }
+```
 
 **[[Back to top|Stylesheet#stylesheet]]**
 
