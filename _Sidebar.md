@@ -13,6 +13,8 @@
 
 ###### DAO Classes
 
+* [PlaceDAO] (PlaceDAO)
+
 * [UserDAO] (UserDAO)
 
 * [EventCategoryDAO] (EventCategoryDAO)
