@@ -184,8 +184,7 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| isUserLoggedIn | boolean | True if the user is logged in and false if the user is logged out
- | false |
+| isUserLoggedIn | boolean | True if the user is logged in and false if the user is logged out | false |
 | loginUtility | LoginUtility| Object that allows access the LoginUtility method to check if the user is logged  | \* \* \* |
 
 ## 2.9. setRatingMessage
@@ -207,8 +206,7 @@
 
 | Name                        | Type             | Description                                                                 | Default Value                                                            |
 | ------ | ---------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| ratingMessageTextView | TextView | TextView that shows the message of the ratingBar label
- | \* \* \* |
+| ratingMessageTextView | TextView | TextView that shows the message of the ratingBar label | \* \* \* |
 
 ## 2.10. setUpRatingBar
 
