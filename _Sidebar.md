@@ -11,6 +11,8 @@
 
 * [EditOrRemoveFragment] (EditOrRemoveFragment)
 
+* [RegisterFragment] (RegisterFragment)
+
 * [ShowPlaceRank] (ShowPlaceRank)
 
 ###### DAO Classes
